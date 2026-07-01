@@ -1,0 +1,16 @@
+DSA -2 
+======================================
+=======variables ==========
+dsa-3 ==== control flow  or flow control
+* to control flow of the program when it will execute how many no times
+* write a code by using if else  and Scanner  valid name and password 
+* constructor is a same like class name
+* constructor is called special number
+*constructor is two types there are:
+ 1.default/no arg/system/predefined
+2.parameterized constructor 
+*constructor  related to object not a static  
+* block are three 
+1.static block
+2.instance block
+3.normal or local block
